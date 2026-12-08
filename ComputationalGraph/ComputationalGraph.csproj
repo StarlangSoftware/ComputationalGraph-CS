@@ -6,13 +6,16 @@
         <Description>Computation Graph library</Description>
         <RepositoryUrl>https://github.com/olcaytaner/ComputationalGraph-CS</RepositoryUrl>
         <PackageId>NlpToolkit-ComputationalGraph</PackageId>
-        <PackageVersion>1.0.0</PackageVersion>
-        <TargetFramework>net8.0</TargetFramework>
+        <PackageVersion>1.0.1</PackageVersion>
+        <TargetFramework>net11.0</TargetFramework>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="NlpToolkit-Classification" Version="1.0.8" />
-      <PackageReference Include="NlpToolkit-Math" Version="1.0.9" />
+      <None Include="..\README.md" Pack="true" PackagePath="\" />
+      <PackageReference Include="NlpToolkit-Classification" Version="1.0.9" />
+      <PackageReference Include="NlpToolkit-Math" Version="1.0.10" />
     </ItemGroup>
 
 </Project>
